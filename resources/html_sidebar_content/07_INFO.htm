@@ -91,20 +91,21 @@ per fini amministrativi o legali.
   </a>.
 </p>
 
+
+
+
+	
 <p>
-  Total visits: <span id="visitor-count">Loading...</span>
+    Total visits: <span id="visitor-count">Loading...</span>
 </p>
+
 <script>
-(function waitForGoatCounter() {
-  if (window.goatcounter && window.goatcounter.visit_count) {
+window.addEventListener('DOMContentLoaded', function() {
     window.goatcounter.visit_count({
-      append: '#visitor-count',
-      path: 'TOTAL'
+        append: '#visitor-count',
+        path: 'TOTAL'
     });
-  } else {
-    setTimeout(waitForGoatCounter, 200);
-  }
-})();
+});
 </script>
     
 </p>    
