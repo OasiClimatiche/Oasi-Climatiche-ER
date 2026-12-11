@@ -107,7 +107,19 @@ window.addEventListener('DOMContentLoaded', function() {
     });
 });
 </script>
-    
+
+
+<p>
+    Numero di visite da dicembre 2026: <span id="visitor-count">Loading...</span>
+</p>
+
+<script>
+window.parent.goatcounter.visit_count({
+    append: '#visitor-count',
+    path: 'TOTAL'
+});
+</script>
+	
 </p>    
 </body>
 </html>
